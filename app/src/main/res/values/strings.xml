@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TerminalApp</string>
+
+    <!-- Error Messages -->
+    <string name="err_msg_invalid_amt">Please enter a valid amount</string>
+    <string name="err_msg_decimal_places">Amount can have up to two decimal places</string>
+    <string name="err_not_enough_balance">Not enough balance</string>
+
+    <!-- Button Labels -->
+    <string name="btn_withdraw">Withdraw</string>
+    <string name="btn_deposit">Deposit</string>
+    <string name="btn_view_transactions">View Transactions</string>
+    <string name="no_transactions_found">No transactions found</string>
+    <string name="title_transaction_history">Transaction History</string>
+</resources>
